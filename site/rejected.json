@@ -100,8 +100,18 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "Chief Accountant",
+  "company": "Headquarters, NASA",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Supervisory Financial Manager",
   "company": "Immediate Office of the Assistant Secretary for Management",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Lead Accountant (Staff)",
+  "company": "Agriculture, Office of the Chief Financial Officer",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -190,6 +200,11 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "ACCOUNTANT",
+  "company": "Secretary of the Navy Offices (SECNAV)",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "AUDITOR",
   "company": "Air Force Civilian Career Training",
   "reason": "no internship or entry-level signal"
@@ -232,11 +247,6 @@
  {
   "title": "FINANCIAL MANAGEMENT ANALYST",
   "company": "Air National Guard Units",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "ACCOUNTANT (STAFF)",
-  "company": "Air Force Elements, U.S. Transportation Command",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -292,11 +302,6 @@
  {
   "title": "FINANCIAL MANAGEMENT SPECIALIST",
   "company": "Air Force Civilian Career Training",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "PROCESS MANAGER NF4",
-  "company": "U.S. Marine Corps",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -460,11 +465,6 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "Financial Analyst",
-  "company": "Commander, Navy Installations Command",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "FINANCIAL MANAGEMENT ANALYST",
   "company": "U.S. Pacific Fleet",
   "reason": "no internship or entry-level signal"
@@ -482,11 +482,6 @@
  {
   "title": "Resource Management Officer",
   "company": "United States Army Installation Management Command",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "Systems Accountant (Open to both U.S. Citizens and Federal Employees)",
-  "company": "Federal Transit Administration",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -756,7 +751,17 @@
  },
  {
   "title": "ACCOUNTANT",
+  "company": "United States Fleet Forces Command",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "ACCOUNTANT",
   "company": "Defense Finance and Accounting Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Financial Management Analyst",
+  "company": "Joint Activities",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -785,8 +790,8 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "Financial Management Analyst",
-  "company": "U.S. Pacific Fleet",
+  "title": "FINANCIAL SYSTEMS ANALYST",
+  "company": "Defense Finance and Accounting Service",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -815,6 +820,11 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "Financial Management Specialist",
+  "company": "Drug Enforcement Administration",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Accountant",
   "company": "Agriculture, Office of the Chief Financial Officer",
   "reason": "no internship or entry-level signal"
@@ -832,6 +842,11 @@
  {
   "title": "Accountant",
   "company": "Deputy Assistant Secretary for Finance",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "ACCOUNTANT",
+  "company": "United States Fleet Forces Command",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -855,6 +870,11 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "Financial Specialist-Technical Analyst",
+  "company": "Internal Revenue Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Accountant",
   "company": "Defense Logistics Agency",
   "reason": "no internship or entry-level signal"
@@ -870,6 +890,26 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "SUPERVISORY FINANCIAL MANAGEMENT ANALYST",
+  "company": "Bureau of Naval Personnel",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Tax Analyst",
+  "company": "Internal Revenue Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Chief Accountant",
+  "company": "Headquarters, NASA",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "FINANCIAL MANAGEMENT ANALYST",
+  "company": "U.S. Marine Corps",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "FINANCIAL ANALYST",
   "company": "Defense Commissary Agency",
   "reason": "no internship or entry-level signal"
@@ -877,6 +917,26 @@
  {
   "title": "Supervisory Financial Manager",
   "company": "Immediate Office of the Assistant Secretary for Management",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Supervisory Financial Administrative Specialist",
+  "company": "Deputy Assistant Secretary for Finance",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Lead Accountant (Staff)",
+  "company": "Agriculture, Office of the Chief Financial Officer",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Financial Management Analyst",
+  "company": "Agricultural Marketing Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "SUPERVISORY FINANCIAL MANAGEMENT ANALYST",
+  "company": "Naval Education and Training Command",
   "reason": "no internship or entry-level signal"
  }
 ]
