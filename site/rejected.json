@@ -200,11 +200,6 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "ACCOUNTANT",
-  "company": "Secretary of the Navy Offices (SECNAV)",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "AUDITOR",
   "company": "Air Force Civilian Career Training",
   "reason": "no internship or entry-level signal"
@@ -257,11 +252,6 @@
  {
   "title": "Auditor - Term",
   "company": "Immigration and Customs Enforcement",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "Accounts Payable Manager #45",
-  "company": "Senate",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -366,12 +356,7 @@
  },
  {
   "title": "Financial Administration Specialist",
-  "company": "U.S. Army Joint Munitions Command",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "Chief Accountant",
-  "company": "Senate",
+  "company": "U.S. Army Sustainment Command",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -517,11 +502,6 @@
  {
   "title": "SUPVISORY FINANCIAL MANAGEMENT SPECIALIST",
   "company": "Naval Education and Training Command",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "Auditor (Performance)",
-  "company": "National Archives and Records Administration",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -775,11 +755,6 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "Supervisory Accountant (Division Director)",
-  "company": "Food and Drug Administration",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "Financial Management Analyst",
   "company": "Office of the Secretary of Defense",
   "reason": "no internship or entry-level signal"
@@ -938,5 +913,85 @@
   "title": "SUPERVISORY FINANCIAL MANAGEMENT ANALYST",
   "company": "Naval Education and Training Command",
   "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Supervisory Accountant (VP & Controller)",
+  "company": "Export-Import Bank of the United States",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Supervisory Accountant (VP & Controller)",
+  "company": "Export-Import Bank of the United States",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "FINANCIAL MANAGEMENT ANALYST",
+  "company": "Defense Finance and Accounting Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Financial Analyst",
+  "company": "Nuclear Regulatory Commission",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Financial Management Analyst",
+  "company": "Indian Health Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "FINANCIAL MANAGEMENT ANALYST",
+  "company": "Naval Facilities Engineering Systems Command",
+  "reason": "outside the US (Naples, Italy)"
+ },
+ {
+  "title": "FINANCIAL MANAGEMENT ANALYST (Title 5)",
+  "company": "Air National Guard Units",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Supervisory Financial Administrative Specialist",
+  "company": "Immediate Office of the Assistant Secretary for Human Resources and Administration",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Accountant (Factory Operational Accountant)",
+  "company": "Bureau of Prisons/Federal Prison System",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Financial Program Specialist (Financial Specialist)",
+  "company": "Bureau of Prisons/Federal Prison System",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "ACCOUNTANT",
+  "company": "Secretary of the Navy Offices (SECNAV)",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Tax Analyst",
+  "company": "Internal Revenue Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Supervisory Auditor (Performance)",
+  "company": "Development Finance Corporation",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "FINANCIAL MANAGEMENT ANALYST",
+  "company": "U.S. Pacific Fleet",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Supervisory Accountant (Supervisory Operating Accountant)",
+  "company": "Bureau of Prisons/Federal Prison System",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "STAFF ACCOUNTANT",
+  "company": "Army National Guard Units",
+  "reason": "requires 4+ years experience"
  }
 ]
