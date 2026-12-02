@@ -10,11 +10,6 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "Staff Accountant",
-  "company": "Securities and Exchange Commission",
-  "reason": "requires 4+ years experience"
- },
- {
   "title": "FINANCIAL MANAGEMENT SPECIALIST",
   "company": "Air Force Civilian Career Training",
   "reason": "no internship or entry-level signal"
@@ -35,21 +30,6 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "Accountant (Systems)",
-  "company": "Offices, Boards and Divisions",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "Supervisory Accountant",
-  "company": "Office of the Secretary of the Interior",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "ACCOUNTANT",
-  "company": "Defense Finance and Accounting Service",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "FINANCIAL MANAGEMENT SPECIALIST",
   "company": "Air Force Civilian Career Training",
   "reason": "no internship or entry-level signal"
@@ -62,11 +42,6 @@
  {
   "title": "Supervisory Auditor (Performance) - Audit Director",
   "company": "Office of Inspector General",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "SUPVISORY FINANCIAL MANAGEMENT SPECIALIST",
-  "company": "Naval Education and Training Command",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -87,6 +62,11 @@
  {
   "title": "Financial Management Specialist",
   "company": "Drug Enforcement Administration",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Tax Policy Analyst",
+  "company": "Internal Revenue Service",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -112,6 +92,11 @@
  {
   "title": "Lead Accountant (Staff)",
   "company": "Agriculture, Office of the Chief Financial Officer",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Accountant",
+  "company": "Internal Revenue Service",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -185,16 +170,6 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "Air National Guard Units",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "Staff Accountant",
-  "company": "Securities and Exchange Commission",
-  "reason": "requires 4+ years experience"
- },
- {
   "title": "FINANCIAL MANAGEMENT ANALYST (TITLE 32)",
   "company": "Air National Guard Units",
   "reason": "no internship or entry-level signal"
@@ -240,11 +215,6 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "Air National Guard Units",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "Auditor",
   "company": "Immigration and Customs Enforcement",
   "reason": "no internship or entry-level signal"
@@ -255,73 +225,13 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "Chief Financial Management NF-04",
-  "company": "United States Army Installation Management Command",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "Accounting Officer",
-  "company": "National Transportation Safety Board",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "Accountant (Systems)",
-  "company": "Offices, Boards and Divisions",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "Supervisory Accountant",
-  "company": "Office of the Secretary of the Interior",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "FINANCIAL MANAGEMENT ANALYST (Title 32)",
   "company": "Air National Guard Units",
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "Financial Management Analyst",
-  "company": "Office of Inspector General",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "ACCOUNTANT",
-  "company": "Defense Finance and Accounting Service",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "FINANCIAL MANAGEMENT SPECIALIST",
   "company": "Air Force Civilian Career Training",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "LEAD ACCOUNTANT",
-  "company": "Defense Finance and Accounting Service",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "ASSISTANT DIRECTOR FOR FINANCIAL OPERATIONS",
-  "company": "Defense Security Cooperation Agency",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "ACCOUNTANT",
-  "company": "Defense Finance and Accounting Service",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "Defense Finance and Accounting Service",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "FINANCIAL SPECIALIST",
-  "company": "Defense Finance and Accounting Service",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "Financial Specialist",
-  "company": "U.S. Army Security Assistance Command",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -340,16 +250,6 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "FINANCIAL MANAGEMENT ANALYST (DATA ANALYTICS)",
-  "company": "Defense Finance and Accounting Service",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "Auditor (Recent Graduate)",
-  "company": "U.S. International Trade Commission",
-  "reason": "requires 4+ years experience"
- },
- {
   "title": "Financial Analyst (Internal Controls), NF-04",
   "company": "United States Army Installation Management Command",
   "reason": "no internship or entry-level signal"
@@ -357,11 +257,6 @@
  {
   "title": "Financial Administration Specialist",
   "company": "U.S. Army Sustainment Command",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "RESOURCE MANAGER",
-  "company": "Army National Guard Units",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -377,21 +272,6 @@
  {
   "title": "Payroll Management Specialist",
   "company": "Smithsonian Institution ",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "AUDITOR",
-  "company": "U.S. Army Corps of Engineers",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "Naval Facilities Engineering Systems Command",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "U.S. Pacific Fleet",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -450,11 +330,6 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "U.S. Pacific Fleet",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "Supervisory Auditor (Performance) - Audit Director",
   "company": "Office of Inspector General",
   "reason": "no internship or entry-level signal"
@@ -475,11 +350,6 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "Business Administrator",
-  "company": "Bureau of Prisons/Federal Prison System",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "Deputy Assistant IG For Audit and Evaluation",
   "company": "Office of Inspector General",
   "reason": "no internship or entry-level signal"
@@ -492,16 +362,6 @@
  {
   "title": "Air Director",
   "company": "Defense Contract Audit Agency",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "Naval Facilities Engineering Systems Command",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "SUPVISORY FINANCIAL MANAGEMENT SPECIALIST",
-  "company": "Naval Education and Training Command",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -530,38 +390,13 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "Business Administrator",
-  "company": "Bureau of Prisons/Federal Prison System",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "Bureau of Naval Personnel",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "Financial Management Analyst",
   "company": "United States Army Installation Management Command",
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "Supervisory Financial Management Specialist",
-  "company": "Department of Energy Headquarters",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "ACCOUNTANT (SYSTEMS)",
-  "company": "Naval Medical Command",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "SUPERVISORY FINANCIAL SERVICES SPECIALIST",
   "company": "Air Combat Command",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "Resource Management Officer",
-  "company": "U.S. Army Reserve Command",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -575,11 +410,6 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "Financial Systems Analyst",
-  "company": "Office of the Secretary of the Interior",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "Financial Management Analyst",
   "company": "Army Tank-Automotive and Armament Command (TACOM)",
   "reason": "no internship or entry-level signal"
@@ -588,11 +418,6 @@
   "title": "Deputy Office Director, Office of User Fees",
   "company": "Food and Drug Administration",
   "reason": "no internship or entry-level signal"
- },
- {
-  "title": "ACCOUNTANT",
-  "company": "U.S. Air Forces, Europe",
-  "reason": "outside the US (Lakenheath, United Kingdom)"
  },
  {
   "title": "Supervisory Accountant",
@@ -615,16 +440,6 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "Secretary of the Navy Offices (SECNAV)",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "Secretary of the Navy Offices (SECNAV)",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "Supervisory Accountant",
   "company": "Office of the Secretary of the Interior",
   "reason": "no internship or entry-level signal"
@@ -635,18 +450,13 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "Naval Education and Training Command",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "ACCOUNTANT",
-  "company": "United States Fleet Forces Command",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "ACCOUNTANT",
   "company": "Naval Air Systems Command",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Supervisory Financial Program Specialist",
+  "company": "Customs and Border Protection",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -670,6 +480,11 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "Tax Policy Analyst",
+  "company": "Internal Revenue Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Resource Management Officer",
   "company": "United States Army Installation Management Command",
   "reason": "no internship or entry-level signal"
@@ -687,6 +502,11 @@
  {
   "title": "SUPERVISORY ACCOUNTANT",
   "company": "Defense Finance and Accounting Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "SUPERVISORY FINANCIAL MANAGEMENT ANALYST",
+  "company": "Commander, Navy Installations Command",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -710,11 +530,6 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "Financial Analyst (Resource Manager)",
-  "company": "Office of the Secretary of Defense",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "Supervisory Accountant",
   "company": "Deputy Assistant Secretary for Finance",
   "reason": "no internship or entry-level signal"
@@ -722,11 +537,6 @@
  {
   "title": "Resource Management Officer",
   "company": "United States Army Installation Management Command",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "U.S. Pacific Fleet",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -757,11 +567,6 @@
  {
   "title": "Financial Management Analyst",
   "company": "Office of the Secretary of Defense",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "Naval Systems Management Activity",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -800,6 +605,11 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "AUDITOR",
+  "company": "Secretary of the Navy Offices (SECNAV)",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Accountant",
   "company": "Agriculture, Office of the Chief Financial Officer",
   "reason": "no internship or entry-level signal"
@@ -817,11 +627,6 @@
  {
   "title": "Accountant",
   "company": "Deputy Assistant Secretary for Finance",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "ACCOUNTANT",
-  "company": "United States Fleet Forces Command",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -935,6 +740,11 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "FINANCIAL MANAGEMENT ANALYST",
+  "company": "Defense Information Systems Agency",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Financial Management Analyst",
   "company": "Indian Health Service",
   "reason": "no internship or entry-level signal"
@@ -945,6 +755,11 @@
   "reason": "outside the US (Naples, Italy)"
  },
  {
+  "title": "SUPERVISORY FINANCIAL MANAGEMENT ANALYST",
+  "company": "Naval Facilities Engineering Systems Command",
+  "reason": "outside the US (Capodichino, Italy)"
+ },
+ {
   "title": "FINANCIAL MANAGEMENT ANALYST (Title 5)",
   "company": "Air National Guard Units",
   "reason": "no internship or entry-level signal"
@@ -952,6 +767,11 @@
  {
   "title": "Supervisory Financial Administrative Specialist",
   "company": "Immediate Office of the Assistant Secretary for Human Resources and Administration",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "FINANCIAL MANAGEMENT ANALYST",
+  "company": "United States Fleet Forces Command",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -980,6 +800,21 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "Supervisory Tax Analyst",
+  "company": "Internal Revenue Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "FINANCIAL MANAGEMENT ANALYST",
+  "company": "Commander, Navy Installations Command",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "ADMINISTRATIVE SPECIALIST",
+  "company": "Commander, Naval Information Warfare Systems Command (NAVWARSYSCOM)",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "FINANCIAL MANAGEMENT ANALYST",
   "company": "U.S. Pacific Fleet",
   "reason": "no internship or entry-level signal"
@@ -990,8 +825,78 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "Supervisory Accountant (Division Director)",
+  "company": "Food and Drug Administration",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "STAFF ACCOUNTANT",
   "company": "Army National Guard Units",
   "reason": "requires 4+ years experience"
+ },
+ {
+  "title": "Supervisory Accountant",
+  "company": "U.S. Army Forces Command",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "FINANCIAL MANAGEMENT ANALYST",
+  "company": "Military Sealift Command",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "TITLE 32 FINANCIAL MANAGEMENT ANALYST (MI 127th CPTS)",
+  "company": "Air National Guard Units",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "FINANCIAL MANAGEMENT ANALYST",
+  "company": "United States Fleet Forces Command",
+  "reason": "outside the US (Capodichino, Italy)"
+ },
+ {
+  "title": "Tax Analyst (Quality Analyst)",
+  "company": "Internal Revenue Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "FINANCIAL MANAGEMENT ANALYST",
+  "company": "STRATEGIC SYSTEMS PROGRAMS (SSP)",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "FINANCIAL SPECIALIST",
+  "company": "Defense Finance and Accounting Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Accountant",
+  "company": "Internal Revenue Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Supervisory Accountant",
+  "company": "Environmental Protection Agency",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "FINANCIAL MANAGEMENT ANALYST (OBO) -T5",
+  "company": "Army National Guard Units",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "AUDITOR (PERFORMANCE)",
+  "company": "Defense Counterintelligence and Security Agency",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Auditor",
+  "company": "Office of Inspector General",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "TICKET AND TRAVEL ASSISTANT",
+  "company": "Air Force Global Strike Command",
+  "reason": "no internship or entry-level signal"
  }
 ]
