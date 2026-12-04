@@ -130,6 +130,11 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "Supervisory Auditor",
+  "company": "Veterans Health Administration",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Accountant",
   "company": "Central Intelligence Agency",
   "reason": "no internship or entry-level signal"
@@ -197,11 +202,6 @@
  {
   "title": "Auditor",
   "company": "Immigration and Customs Enforcement",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "FINANCIAL MANAGEMENT ANALYST (TITLE 32)",
-  "company": "Air National Guard Units",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -427,6 +427,11 @@
  {
   "title": "SUPERVISORY ACCOUNTANT",
   "company": "Defense Finance and Accounting Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "SUPERVISORY FINANCIAL SPECIALIST (Title 32)",
+  "company": "Air National Guard Units",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -1113,5 +1118,60 @@
   "title": "FINANCIAL MANAGEMENT ANALYST",
   "company": "U.S. Marine Corps",
   "reason": "outside the US (Camp Foster, Japan)"
+ },
+ {
+  "title": "Senior Financial Management Analyst",
+  "company": "Space Systems Command",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Supervisory Auditor",
+  "company": "Veterans Health Administration",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Accountant",
+  "company": "Defense Logistics Agency",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Financial Management Specialist",
+  "company": "Deputy Assistant Secretary for Finance",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Accountant (Regional Accountant)",
+  "company": "Bureau of Prisons/Federal Prison System",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "SUPERVISORY FINANCIAL SPECIALIST",
+  "company": "Defense Finance and Accounting Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Financial Management Specialist",
+  "company": "Federal Emergency Management Agency",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "SUPERVISORY FINANCIAL SERVICES SPECIALIST",
+  "company": "Air Education and Training Command",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "AUDITOR",
+  "company": "Defense Commissary Agency",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "AUDITOR",
+  "company": "Defense Commissary Agency",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Auditor",
+  "company": "Pension Benefit Guaranty Corporation",
+  "reason": "no internship or entry-level signal"
  }
 ]
