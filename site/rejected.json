@@ -90,6 +90,11 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "Financial Program Consultant",
+  "company": "Internal Revenue Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Public Notice - Accountant (Direct Hire)",
   "company": "George C. Marshall Space Flight Center",
   "reason": "no internship or entry-level signal"
@@ -117,6 +122,16 @@
  {
   "title": "Supervisory Auditor",
   "company": "Veterans Health Administration",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Tax Analyst",
+  "company": "Internal Revenue Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "ACCOUNTANT (STAFF)",
+  "company": "Naval Facilities Engineering Systems Command",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -445,6 +460,11 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "Lead Accountant (Staff)",
+  "company": "U.S. Military Academy",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Financial Specialist-Technical Analyst-Amended",
   "company": "Internal Revenue Service",
   "reason": "no internship or entry-level signal"
@@ -510,6 +530,11 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "Lead Grants Financial Analyst",
+  "company": "National Institutes of Health",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "SUPERVISORY FINANCIAL MANAGEMENT ANALYST",
   "company": "Naval Facilities Engineering Systems Command",
   "reason": "outside the US (Capodichino, Italy)"
@@ -547,11 +572,6 @@
  {
   "title": "Supervisory Tax Analyst",
   "company": "Internal Revenue Service",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "Commander, Navy Installations Command",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -900,6 +920,11 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "Financial Program Consultant",
+  "company": "Internal Revenue Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Division Director within the Office of the Chief Financial Officer",
   "company": "Office of the Secretary of the Interior",
   "reason": "no internship or entry-level signal"
@@ -917,6 +942,11 @@
  {
   "title": "FINANCIAL MANAGEMENT ANALYST",
   "company": "Naval Air Systems Command",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Financial Administrative Specialist (Senior Accountant)",
+  "company": "Deputy Assistant Secretary for Finance",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -980,6 +1010,11 @@
   "reason": "outside the US (Camp Foster, Japan)"
  },
  {
+  "title": "Processing Accountant",
+  "company": "Bureau of the Fiscal Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Financial Management Analyst",
   "company": "Immediate Office of the Chief of Naval Operations",
   "reason": "no internship or entry-level signal"
@@ -992,6 +1027,31 @@
  {
   "title": "Supervisory Auditor",
   "company": "Veterans Health Administration",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Tax Analyst",
+  "company": "Internal Revenue Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "ACCOUNTANT (STAFF)",
+  "company": "Naval Facilities Engineering Systems Command",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Supervisory Financial Specialist",
+  "company": "National Park Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "FINANCIAL MANAGEMENT SPECIALIST",
+  "company": "Air Force Civilian Career Training",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Financial Analyst",
+  "company": "Drug Enforcement Administration",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -1035,8 +1095,33 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "FINANCIAL MANAGEMENT ANALYST",
+  "company": "U.S. Marine Corps",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Auditor",
   "company": "Pension Benefit Guaranty Corporation",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "FINANCIAL MANAGEMENT ANALYST",
+  "company": "Naval Sea Systems Command",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Financial Specialist (Portfolio Analyst)",
+  "company": "Export-Import Bank of the United States",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Financial Specialist (Portfolio Analyst)",
+  "company": "Export-Import Bank of the United States",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "FINANCIAL MANAGEMENT ANALYST",
+  "company": "Naval Facilities Engineering Systems Command",
   "reason": "no internship or entry-level signal"
  },
  {
