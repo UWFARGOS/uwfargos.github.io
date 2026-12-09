@@ -115,6 +115,11 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "Supervisory Resource Manager",
+  "company": "Cybersecurity and Infrastructure Security Agency",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Accountant",
   "company": "Central Intelligence Agency",
   "reason": "no internship or entry-level signal"
@@ -635,6 +640,11 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "FINANCIAL MANAGEMENT ANALYST",
+  "company": "Bureau of Naval Personnel",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Cost Accountant",
   "company": "Bureau of Prisons/Federal Prison System",
   "reason": "no internship or entry-level signal"
@@ -1087,6 +1097,21 @@
  {
   "title": "Supervisory Accountant- Not to exceed 1yr, may be extended 1yr mbmp",
   "company": "Internal Revenue Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Supervisory Resource Manager",
+  "company": "Cybersecurity and Infrastructure Security Agency",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "OWD Program Manager",
+  "company": "Defense Contract Audit Agency",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Financial Program Specialist (Financial Specialist)",
+  "company": "Bureau of Prisons/Federal Prison System",
   "reason": "no internship or entry-level signal"
  }
 ]
