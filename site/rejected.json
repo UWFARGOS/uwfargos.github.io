@@ -270,11 +270,6 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "STAFF ACCOUNTANT",
-  "company": "Army National Guard Units",
-  "reason": "requires 4+ years experience"
- },
- {
   "title": "TITLE 32 FINANCIAL MANAGEMENT ANALYST (MI 127th CPTS)",
   "company": "Air National Guard Units",
   "reason": "no internship or entry-level signal"
@@ -1152,6 +1147,51 @@
  {
   "title": "Supervisory Auditor",
   "company": "Office of Personnel Management",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Financial Management Analyst (Title 32) (Indefinite)",
+  "company": "Army National Guard Units",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Senior Operations Accountant",
+  "company": "Securities and Exchange Commission",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Accountant (Accountant)",
+  "company": "Bureau of Prisons/Federal Prison System",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "FINANCIAL MANAGEMENT ANALYST",
+  "company": "U.S. Marine Corps",
+  "reason": "outside the US (Camp Foster, Japan)"
+ },
+ {
+  "title": "STAFF ACCOUNTANT (Title 32)",
+  "company": "Army National Guard Units",
+  "reason": "requires 4+ years experience"
+ },
+ {
+  "title": "STAFF ACCOUNTANT (Title 5)",
+  "company": "Army National Guard Units",
+  "reason": "requires 4+ years experience"
+ },
+ {
+  "title": "Supervisory Associate Advocate (Local Taxpayer Advocate)",
+  "company": "Internal Revenue Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Financial Program Specialist (Regional Financial Specialist)",
+  "company": "Bureau of Prisons/Federal Prison System",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "VCS Supervisory Accountant- St Louis MO",
+  "company": "Veterans Health Administration",
   "reason": "no internship or entry-level signal"
  }
 ]
