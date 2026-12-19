@@ -1,7 +1,49 @@
 {
- "generated": "2026-12-18T21:33:51+00:00",
- "count": 13,
+ "generated": "2026-12-19T03:48:09+00:00",
+ "count": 15,
  "jobs": [
+  {
+   "id": "wd-regions-R108433",
+   "title": "Consumer Lending Staff Accountant",
+   "company": "Regions Bank",
+   "location": "Hoover, AL - Riverchase North Building (Birmingham, AL)",
+   "url": "https://regions.wd5.myworkdayjobs.com/Regions_Careers/job/Hoover-AL---Riverchase-North-Building-Birmingham-AL/Consumer-Lending-Staff-Accountant_R108433",
+   "posted": "Posted Yesterday",
+   "flags": [],
+   "bucket": "Accounting Operations",
+   "level": "Entry level",
+   "state": "AL",
+   "employer_kind": "bank",
+   "snippet": "",
+   "locations": [
+    "Hoover, AL - Riverchase North Building (Birmingham, AL)"
+   ],
+   "states": [
+    "AL"
+   ],
+   "extra_locations": 0
+  },
+  {
+   "id": "wd-regions-R107746",
+   "title": "Staff Accountant",
+   "company": "Regions Bank",
+   "location": "Birmingham, AL - Regions Center",
+   "url": "https://regions.wd5.myworkdayjobs.com/Regions_Careers/job/Birmingham-AL---Regions-Center/Staff-Accountant_R107746-1",
+   "posted": "Posted 23 Days Ago",
+   "flags": [],
+   "bucket": "Accounting Operations",
+   "level": "Entry level",
+   "state": "AL",
+   "employer_kind": "bank",
+   "snippet": "",
+   "locations": [
+    "Birmingham, AL - Regions Center"
+   ],
+   "states": [
+    "AL"
+   ],
+   "extra_locations": 0
+  },
   {
    "id": "us-PA-13084463-AF-26-263",
    "title": "STAFF ACCOUNTANT",
