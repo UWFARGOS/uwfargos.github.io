@@ -1,7 +1,30 @@
 {
- "generated": "2026-12-22T13:27:06+00:00",
- "count": 13,
+ "generated": "2026-12-22T22:43:34+00:00",
+ "count": 14,
  "jobs": [
+  {
+   "id": "us-ID-13137680-AF-26-6571",
+   "title": "FINANCIAL MANAGEMENT ANALYST",
+   "company": "Air National Guard Units",
+   "location": "Boise, Idaho",
+   "url": "https://www.usajobs.gov:443/job/897662400",
+   "posted": "2026-12-22T11:39:47.0530",
+   "flags": [
+    "Sophomore eligible"
+   ],
+   "bucket": "Commercial & Credit",
+   "level": "Internship",
+   "state": "ID",
+   "employer_kind": "government",
+   "snippet": "Military Grades: E-1 through E-6 Compatible Military Assignments: 6F0X1 or ability to obtain THE FOLLOWING QUALIFICATIONS MUST BE REPRESENTED BY THE CONTENTS OF YOUR RESUME. Verbiage displayed on your resume or application must contain your own words. You may refer to position de",
+   "locations": [
+    "Boise, Idaho"
+   ],
+   "states": [
+    "ID"
+   ],
+   "extra_locations": 0
+  },
   {
    "id": "us-PA-13084463-AF-26-263",
    "title": "STAFF ACCOUNTANT",
