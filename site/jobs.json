@@ -1,7 +1,178 @@
 {
- "generated": "2026-12-23T04:42:36+00:00",
- "count": 14,
+ "generated": "2026-12-23T13:04:14+00:00",
+ "count": 22,
  "jobs": [
+  {
+   "id": "wd-regions-R108433",
+   "title": "Consumer Lending Staff Accountant",
+   "company": "Regions Bank",
+   "location": "Hoover, AL - Riverchase North Building (Birmingham, AL)",
+   "url": "https://regions.wd5.myworkdayjobs.com/Regions_Careers/job/Hoover-AL---Riverchase-North-Building-Birmingham-AL/Consumer-Lending-Staff-Accountant_R108433",
+   "posted": "Posted 6 Days Ago",
+   "flags": [],
+   "bucket": "Accounting Operations",
+   "level": "Entry level",
+   "state": "AL",
+   "employer_kind": "bank",
+   "snippet": "",
+   "locations": [
+    "Hoover, AL - Riverchase North Building (Birmingham, AL)"
+   ],
+   "states": [
+    "AL"
+   ],
+   "extra_locations": 0
+  },
+  {
+   "id": "wd-truist-R0121639",
+   "title": "Wholesale Credit Delivery Analyst II",
+   "company": "Truist",
+   "location": "Atlanta, GA",
+   "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA/Wholesale-Credit-Delivery-Analyst-II_R0121639",
+   "posted": "Posted 30+ Days Ago",
+   "flags": [
+    "Check location"
+   ],
+   "bucket": "Commercial & Credit",
+   "level": "Entry level",
+   "state": "GA",
+   "employer_kind": "bank",
+   "snippet": "",
+   "locations": [
+    "Atlanta, GA",
+    "2 Locations"
+   ],
+   "states": [
+    "GA"
+   ],
+   "extra_locations": 1
+  },
+  {
+   "id": "wd-truist-R0117947",
+   "title": "Business Data & Regulatory Reporting Analyst II",
+   "company": "Truist",
+   "location": "3 Locations",
+   "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/Charlotte-NC/Business-Data-Analyst-II_R0117947",
+   "posted": "Posted 30+ Days Ago",
+   "flags": [
+    "Check location"
+   ],
+   "bucket": "General Finance & Accounting",
+   "level": "Entry level",
+   "state": null,
+   "employer_kind": "bank",
+   "snippet": "",
+   "locations": [
+    "3 Locations"
+   ],
+   "states": [],
+   "extra_locations": 0
+  },
+  {
+   "id": "wd-truist-R0118399",
+   "title": "Risk Finance Data Management Analyst II- Finance Regulatory Data",
+   "company": "Truist",
+   "location": "4 Locations",
+   "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/Charlotte-NC/Risk-Finance-Data-Management-Analyst-II--Finance-Regulatory-Data_R0118399-1",
+   "posted": "Posted 30+ Days Ago",
+   "flags": [
+    "Check location"
+   ],
+   "bucket": "General Finance & Accounting",
+   "level": "Entry level",
+   "state": null,
+   "employer_kind": "bank",
+   "snippet": "",
+   "locations": [
+    "4 Locations"
+   ],
+   "states": [],
+   "extra_locations": 0
+  },
+  {
+   "id": "wd-truist-R0121977",
+   "title": "Securitized Products Originations Analyst I",
+   "company": "Truist",
+   "location": "New York, NY",
+   "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/New-York-NY/Securitized-Products-Originations-Analyst-I_R0121977",
+   "posted": "Posted 30 Days Ago",
+   "flags": [],
+   "bucket": "General Finance & Accounting",
+   "level": "Entry level",
+   "state": "NY",
+   "employer_kind": "bank",
+   "snippet": "",
+   "locations": [
+    "New York, NY"
+   ],
+   "states": [
+    "NY"
+   ],
+   "extra_locations": 0
+  },
+  {
+   "id": "wd-regions-R107746",
+   "title": "Staff Accountant",
+   "company": "Regions Bank",
+   "location": "Birmingham, AL - Regions Center",
+   "url": "https://regions.wd5.myworkdayjobs.com/Regions_Careers/job/Birmingham-AL---Regions-Center/Staff-Accountant_R107746-1",
+   "posted": "Posted 28 Days Ago",
+   "flags": [],
+   "bucket": "Accounting Operations",
+   "level": "Entry level",
+   "state": "AL",
+   "employer_kind": "bank",
+   "snippet": "Thank you for your interest in a career at Regions. At Regions, we believe associates deserve more than just a job. We believe in offering performance-driven individuals a place where they can build a career --- a place to expect more opportunities. If you are focused on results,",
+   "locations": [
+    "Birmingham, AL - Regions Center"
+   ],
+   "states": [
+    "AL"
+   ],
+   "extra_locations": 0
+  },
+  {
+   "id": "wd-truist-R0122737",
+   "title": "Investment Analyst I",
+   "company": "Truist",
+   "location": "Fort Lauderdale, FL",
+   "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/Fort-Lauderdale-FL/Investment-Analyst-I_R0122737",
+   "posted": "Posted 13 Days Ago",
+   "flags": [],
+   "bucket": "General Finance & Accounting",
+   "level": "Entry level",
+   "state": "FL",
+   "employer_kind": "bank",
+   "snippet": "",
+   "locations": [
+    "Fort Lauderdale, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "extra_locations": 0
+  },
+  {
+   "id": "us-27-13145920P-CFM-510-4",
+   "title": "Supervisory Staff Accountant",
+   "company": "Internal Revenue Service",
+   "location": "Beckley, West Virginia",
+   "url": "https://www.usajobs.gov:443/job/897609400",
+   "posted": "2026-12-23T00:00:00.0000",
+   "flags": [],
+   "bucket": "Accounting Operations",
+   "level": "Entry level",
+   "state": "WV",
+   "employer_kind": "government",
+   "snippet": "Federal experience is not required. Experience may have been gained in the public sector, private sector or through Volunteer Service. One year of experience refers to full-time work; part-timework is considered on a prorated basis. To ensure full credit for your work experience,",
+   "locations": [
+    "Beckley, West Virginia"
+   ],
+   "states": [
+    "WV"
+   ],
+   "extra_locations": 0
+  },
   {
    "id": "us-ID-13137680-AF-26-6571",
    "title": "FINANCIAL MANAGEMENT ANALYST",
