@@ -255,11 +255,6 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "ACCOUNTANT",
-  "company": "Army National Guard Units",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "Auditor",
   "company": "Immigration and Customs Enforcement",
   "reason": "no internship or entry-level signal"
@@ -305,32 +300,12 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "Auditor",
-  "company": "Agricultural Marketing Service",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "SUPERVISORY AUDITOR (MERIT, T5)",
-  "company": "Army National Guard Units",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "Supervisory Accountant",
   "company": "Commander, Navy Installations Command",
   "reason": "no internship or entry-level signal"
  },
  {
   "title": "LEAD ACCOUNTANT",
-  "company": "Defense Finance and Accounting Service",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "ACCOUNTANT(STAFF)",
-  "company": "Naval Supply Systems Command",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "SUPERVISORY ACCOUNTANT",
   "company": "Defense Finance and Accounting Service",
   "reason": "no internship or entry-level signal"
  },
@@ -367,11 +342,6 @@
  {
   "title": "Financial Specialist",
   "company": "Executive Office for Immigration Review",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "Naval Sea Systems Command",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -432,11 +402,6 @@
  {
   "title": "Supervisory Accountant",
   "company": "Department of Energy Headquarters",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "Accountant",
-  "company": "Indian Health Service",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -530,16 +495,6 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "Senior Financial Management Specialist",
-  "company": "Nuclear Regulatory Commission",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "Business Administrator (Business Administrator)",
-  "company": "Bureau of Prisons/Federal Prison System",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "Supervisory Recreation Fee Specialist",
   "company": "National Park Service",
   "reason": "no internship or entry-level signal"
@@ -578,21 +533,6 @@
   "title": "Senior Operations Accountant",
   "company": "Securities and Exchange Commission",
   "reason": "no internship or entry-level signal"
- },
- {
-  "title": "Accountant (Accountant)",
-  "company": "Bureau of Prisons/Federal Prison System",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "Tax Analyst",
-  "company": "Internal Revenue Service",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "U.S. Marine Corps",
-  "reason": "outside the US (Camp Foster, Japan)"
  },
  {
   "title": "Accountant",
@@ -647,11 +587,6 @@
  {
   "title": "FINANCIAL MANAGEMENT ANALYST",
   "company": "Military Sealift Command",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "United States Fleet Forces Command",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -760,6 +695,11 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "Gift Fund Account Specialist",
+  "company": "U.S. Military Academy",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Excise Tax Auditor",
   "company": "Alcohol and Tobacco Tax and Trade Bureau",
   "reason": "no internship or entry-level signal"
@@ -772,11 +712,6 @@
  {
   "title": "SUPERVISORY DEFENSE TRAVEL ADMINISTRATOR",
   "company": "US Army Financial Management Command",
-  "reason": "no internship or entry-level signal"
- },
- {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "U.S. Marine Corps",
   "reason": "no internship or entry-level signal"
  },
  {
@@ -995,6 +930,11 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "FINANCIAL MANAGEMENT ANALYST",
+  "company": "Military Sealift Command",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Supervisory Accountant",
   "company": "Immediate Office of the Assistant Secretary for Management",
   "reason": "no internship or entry-level signal"
@@ -1020,8 +960,18 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "ACCOUNTANT",
+  "company": "Naval Medical Command",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "FINANCIAL MANAGEMENT ANALYST",
   "company": "Defense Finance and Accounting Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Supervisory Financial Administrative Specialist (Accounts Management)",
+  "company": "Immediate Office of the Assistant Secretary for Management",
   "reason": "no internship or entry-level signal"
  },
  {
