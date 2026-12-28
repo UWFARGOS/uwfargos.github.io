@@ -100,6 +100,11 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "Supervisory Accountant",
+  "company": "Immediate Office of the Assistant Secretary for Management",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Accountant",
   "company": "Central Intelligence Agency",
   "reason": "no internship or entry-level signal"
@@ -355,11 +360,6 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "FINANCIAL MANAGEMENT ANALYST",
-  "company": "Naval Facilities Engineering Systems Command",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "Supervisory Recreation Fee Specialist (Revenue and Fee Business Manager)",
   "company": "National Park Service",
   "reason": "no internship or entry-level signal"
@@ -605,6 +605,11 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "Financial Management Specialist (Recent Graduate)",
+  "company": "Farm Production and Conservation (FPAC) Business Center",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Tax Analyst",
   "company": "Internal Revenue Service",
   "reason": "no internship or entry-level signal"
@@ -745,11 +750,6 @@
   "reason": "no internship or entry-level signal"
  },
  {
-  "title": "COMPTROLLER",
-  "company": "Nuclear Regulatory Commission",
-  "reason": "no internship or entry-level signal"
- },
- {
   "title": "ACCOUNTANT",
   "company": "Defense Finance and Accounting Service",
   "reason": "no internship or entry-level signal"
@@ -856,6 +856,11 @@
  },
  {
   "title": "FINANCIAL MANAGEMENT ANALYST",
+  "company": "Naval Facilities Engineering Systems Command",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "FINANCIAL MANAGEMENT ANALYST",
   "company": "Bureau of Naval Personnel",
   "reason": "no internship or entry-level signal"
  },
@@ -955,6 +960,11 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "Supervisory Accountant",
+  "company": "Immediate Office of the Assistant Secretary for Management",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "Supervisory Financial Management Specialist-RRM",
   "company": "Immediate Office of the Assistant Secretary for Management",
   "reason": "no internship or entry-level signal"
@@ -980,8 +990,38 @@
   "reason": "no internship or entry-level signal"
  },
  {
+  "title": "CHIEF OF STAFF",
+  "company": "Defense Finance and Accounting Service",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "SUPERVISORY FINANCIAL SPECIALIST",
+  "company": "Air Education and Training Command",
+  "reason": "no internship or entry-level signal"
+ },
+ {
   "title": "ACCOUNTANT",
   "company": "Veterans Health Administration",
   "reason": "requires 4+ years experience"
+ },
+ {
+  "title": "Financial Management Analyst",
+  "company": "Naval Intelligence Activity",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Financial Program Specialist (Financial Specialist)",
+  "company": "Bureau of Prisons/Federal Prison System",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Senior Auditor",
+  "company": "National Nuclear Security Administration",
+  "reason": "no internship or entry-level signal"
+ },
+ {
+  "title": "Assistant Inspector General for Audit",
+  "company": "AmeriCorps",
+  "reason": "no internship or entry-level signal"
  }
 ]
